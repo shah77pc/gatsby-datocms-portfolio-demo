@@ -1,6 +1,6 @@
 # Gatsby and DatoCMS Portfolio Demo
 
-This repository preserves a Gatsby portfolio example by Dato SRL. `package.json` names Stefano Verna as author, and the MIT license credits Dato SRL (2020). The project demonstrates how Gatsby builds portfolio pages from DatoCMS content.
+A Gatsby portfolio demo by Dato SRL. `package.json` credits Stefano Verna, and the MIT license credits Dato SRL (2020). Gatsby builds portfolio pages from DatoCMS content.
 
 ## How the code is organized
 
@@ -21,9 +21,9 @@ Gatsby reads the `DATO_API_TOKEN` environment variable and fetches content throu
 
 ## Running the demo
 
-The upstream instructions below describe `npm install`, a local `.env` file containing a read-only DatoCMS token, `npm run develop`, and `npm run build`. Keep the token local: `.env` is ignored by Git. The dependency list targets Gatsby 2 and React 16.
+Install dependencies with `npm install`, place a read-only DatoCMS token in a local `.env` file, then use `npm run develop` or `npm run build`. Keep the token local: `.env` is ignored by Git. The dependency list targets Gatsby 2 and React 16. DatoCMS setup details follow below.
 
-## Original upstream documentation
+## DatoCMS setup notes
 # Gatsby Portfolio Website
 
 This repo contains a static website written with [GatsbyJS](https://www.gatsbyjs.org/), integrated with content coming from [DatoCMS](https://www.datocms.com).
