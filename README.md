@@ -1,3 +1,9 @@
+<!-- profile-project-panel -->
+<img src="assets/project-overview.png" alt="Gatsby + DatoCMS Portfolio Demo: A Gatsby portfolio demo that sources content from DatoCMS. This repository is a copy of the DatoCMS example rather than an original portfolio build." width="1200">
+
+<details>
+<summary>Original documentation</summary>
+
 # Gatsby Portfolio Website
 
 This repo contains a static website written with [GatsbyJS](https://www.gatsbyjs.org/), integrated with content coming from [DatoCMS](https://www.datocms.com).
@@ -50,3 +56,5 @@ This websites uses:
 
 - [GatsbyJS](https://github.com/gatsbyjs/gatsby) as website generator;
 - [gatsby-source-datocms](https://github.com/datocms/gatsby-source-datocms) to integrate the website with DatoCMS.
+
+</details>
