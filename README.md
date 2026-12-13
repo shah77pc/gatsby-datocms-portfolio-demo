@@ -1,5 +1,5 @@
 <!-- profile-project-panel -->
-<img src="assets/project-overview.png" alt="Gatsby + DatoCMS Portfolio Demo: A Gatsby portfolio demo that sources content from DatoCMS. This repository is a copy of the DatoCMS example rather than an original portfolio build." width="1200">
+<img src="assets/project-overview.png" alt="Gatsby and DatoCMS Portfolio Demo: A Gatsby portfolio demo backed by DatoCMS content." width="1200">
 
 <details>
 <summary>Original documentation</summary>
