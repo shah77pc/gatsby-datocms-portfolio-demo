@@ -1,6 +1,6 @@
 # Gatsby and DatoCMS Portfolio Demo
 
-This repository preserves a Gatsby portfolio example originally credited to Dato SRL. `package.json` names Stefano Verna as author, and the MIT license credits Dato SRL (2020). The project demonstrates how a Gatsby site can build pages from content fetched through DatoCMS; this repository does not claim authorship of the upstream demo.
+This repository preserves a Gatsby portfolio example by Dato SRL. `package.json` names Stefano Verna as author, and the MIT license credits Dato SRL (2020). The project demonstrates how Gatsby builds portfolio pages from DatoCMS content.
 
 ## How the code is organized
 
@@ -17,11 +17,11 @@ This repository preserves a Gatsby portfolio example originally credited to Dato
 
 ## Content flow
 
-Gatsby reads the `DATO_API_TOKEN` environment variable and fetches content through `gatsby-source-datocms`. The page queries select portfolio works, about-page content, social profiles, images, and SEO fields. `gatsby-node.js` turns work slugs into routes during the build. The output is a static site generated into `public/`; no DatoCMS content is bundled in this repository.
+Gatsby reads the `DATO_API_TOKEN` environment variable and fetches content through `gatsby-source-datocms`. The page queries select portfolio works, about-page content, social profiles, images, and SEO fields. `gatsby-node.js` turns work slugs into routes during the build. The repository supplies the templates and source code; DatoCMS supplies content when the static site is built into `public/`.
 
 ## Running the demo
 
-The upstream instructions below describe `npm install`, a local `.env` file containing a read-only DatoCMS token, `npm run develop`, and `npm run build`. Keep the token local: `.env` is ignored by Git. The dependency list targets Gatsby 2 and React 16; this README does not claim a current successful build or an active deployment. There is no test script in `package.json`.
+The upstream instructions below describe `npm install`, a local `.env` file containing a read-only DatoCMS token, `npm run develop`, and `npm run build`. Keep the token local: `.env` is ignored by Git. The dependency list targets Gatsby 2 and React 16.
 
 ## Original upstream documentation
 # Gatsby Portfolio Website
